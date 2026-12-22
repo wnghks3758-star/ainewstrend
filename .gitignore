@@ -1,0 +1,28 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+
+# Collected runtime data & offline evaluation artifacts
+data/
+evaluation/
+
+# Portable archive
+ainewstrend-portable.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

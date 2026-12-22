@@ -1,0 +1,23 @@
+ainewstrend portable source package
+
+1. Extract the ZIP and open a terminal in the ainewstrend folder.
+2. Install Python 3.12 and create a virtual environment:
+   python -m venv .venv
+3. Activate that environment and install dependencies:
+   python -m pip install -r requirements.txt
+   python -m spacy download en_core_web_sm
+4. Copy .env.example to .env and set your API credentials.
+5. Show collection settings:
+   python -m news_pipeline.collection schedule --show
+6. Run the scheduler (default start date: 2027-01-01):
+   python -m news_pipeline.collection schedule
+   For an earlier start, add --start-date YYYY-MM-DD.
+7. Show filtering model details:
+   python -m news_pipeline.filtering info
+
+Google discoveries are deduplicated before direct Diffbot extraction.
+Diffbot resolvedPageUrl/pageUrl supplies the canonical publisher URL.
+See README.md and docs/description/collection_README.md for details.
+
+This package includes source, models and documentation. Runtime data,
+credentials, virtual environments and executable launcher files are excluded.

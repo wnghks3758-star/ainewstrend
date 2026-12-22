@@ -1,0 +1,58 @@
+{
+  "model_name": "quality_filter_current_6f",
+  "model_file": "model.ubj",
+  "created_at_kst": "2026-12-10T17:17:16.327655+09:00",
+  "xgboost_version": "3.4.1",
+  "embedding_model": "text-embedding-3-small",
+  "embedding_dimension": 768,
+  "features": [
+    "sim_max",
+    "sim_top3",
+    "centroid_cosine",
+    "sentence_count",
+    "title_non_echo_sentence_trigram_coverage",
+    "body_characters"
+  ],
+  "model_settings": {
+    "n_estimators": 150,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 2,
+    "subsample": 1,
+    "colsample_bytree": 1,
+    "reg_lambda": 1,
+    "scale_pos_weight": 1,
+    "tree_method": "hist",
+    "n_jobs": 1,
+    "random_state": 42,
+    "eval_metric": "logloss"
+  },
+  "positive_label": "unusable",
+  "threshold_policy": "recall_budget_02",
+  "threshold": 0.23053525388240814,
+  "reference_thresholds_oof": {
+    "recall_budget_02": {
+      "threshold": 0.23053525388240814,
+      "tp": 60,
+      "fp": 19
+    },
+    "recall_budget_05": {
+      "threshold": 0.07424472272396088,
+      "tp": 67,
+      "fp": 49
+    },
+    "normal_99": {
+      "threshold": 0.5598652958869934,
+      "tp": 57,
+      "fp": 5
+    }
+  },
+  "training_cohort": {
+    "source_dir": "C:\\Users\\kimjh6443\\Desktop\\ainewstrend\\evaluation\\quality-2026-12-03-2200",
+    "rows": 1088,
+    "unusable_rows": 76,
+    "usable_rows": 1012,
+    "oof_default_policy_tp": 60,
+    "oof_default_policy_fp": 19
+  }
+}
